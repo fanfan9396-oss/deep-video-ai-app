@@ -94,7 +94,7 @@ export default function CreatePage({ navigate }) {
     <div className="page create-page">
       <AppHeader
         title="创作中心"
-        subtitle="8 大 AI 能力，灵感随时开工"
+        subtitle="全部 AI 能力，灵感随时开工"
         right={
           <button type="button" className="icon-button soft" aria-label="搜索">
             <Icon name="search" size={20} />

@@ -135,7 +135,7 @@ export default function HomePage({ navigate, openTab }) {
           <span>应用评分</span>
         </div>
         <div>
-          <strong>8+</strong>
+          <strong>10+</strong>
           <span>AI 创作能力</span>
         </div>
         <div>
