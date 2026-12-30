@@ -82,6 +82,13 @@ const categories = [
 
 export default function CreatePage({ navigate }) {
   const [category, setCategory] = useState('all')
+  const categoryRoutes = {
+    video: ['video', 'oneclick', 'dance'],
+    image: ['draw'],
+    music: ['music', 'sing'],
+    talk: ['talk'],
+  }
+  const visibleTools = tools.filter((tool) => category === 'all' || categoryRoutes[category]?.includes(tool.route))
 
   return (
     <div className="page create-page">
@@ -119,7 +126,7 @@ export default function CreatePage({ navigate }) {
 
       <SectionTitle title="创作工具" action="我的草稿" onAction={() => {}} />
       <div className="create-tool-grid">
-        {tools.map((tool) => (
+        {visibleTools.map((tool) => (
           <button
             key={tool.title}
             type="button"

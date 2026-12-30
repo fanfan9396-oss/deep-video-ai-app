@@ -14,6 +14,17 @@ const filters = [
   { id: 'ppt', label: 'PPT' },
 ]
 
+const typeLabels = {
+  video: '视频',
+  oneclick: '成片',
+  draw: '图片',
+  music: '音乐',
+  sing: '唱歌',
+  dance: '跳舞',
+  talk: '口播',
+  ppt: 'PPT',
+}
+
 export default function HistoryPage({ onBack, creations }) {
   const [filter, setFilter] = useState('all')
   const [selected, setSelected] = useState(null)
@@ -42,7 +53,7 @@ export default function HistoryPage({ onBack, creations }) {
               )}
               <span className="history-shade" />
               <span className="history-type">
-                {item.type === 'video' ? '视频' : item.type === 'oneclick' ? '成片' : item.type === 'draw' ? '图片' : '音乐'}
+                {typeLabels[item.type] || '作品'}
               </span>
               <span className="history-title">{item.title}</span>
             </button>
